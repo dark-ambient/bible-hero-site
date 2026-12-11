@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Bible Hero</title>
+<meta name="description" content="How the Bible Hero iPhone app handles your information.">
+<!--
+  MAINTAINERS: this policy describes app version 1.0 exactly: no account, no server, no analytics or
+  advertising SDKs. Before shipping any build that adds PostHog, AppsFlyer, Meta, TikTok, RevenueCat,
+  Superwall or any other service that sends data off the device, update sections 2, 4, 5 and 6, the
+  App Privacy answers in App Store Connect (docs/APP_PRIVACY.md) and PrivacyInfo.xcprivacy.
+  Replace every [BRACKETED] placeholder before publishing.
+-->
+<style>
+  :root { color-scheme: light dark; --fg:#1f1a14; --muted:#6b6257; --bg:#fbf8f3; --card:#fff; --line:#e7dfd3; --accent:#b8682e; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#efe9e1; --muted:#a99f93; --bg:#16130f; --card:#1f1b16; --line:#332d25; --accent:#e8a061; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 22px 80px; }
+  h1 { font-family: "New York", Georgia, serif; font-size: 2.3rem; line-height:1.15; margin: 0 0 6px; }
+  h2 { font-family: "New York", Georgia, serif; font-size: 1.35rem; margin: 40px 0 8px; }
+  h3 { font-size: 1.02rem; margin: 22px 0 4px; }
+  p, li { margin: 8px 0; }
+  .meta { color: var(--muted); margin: 0 0 28px; }
+  .summary { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 22px; }
+  .summary h2 { margin-top: 4px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  a { color: var(--accent); }
+  @media (max-width: 600px) {
+    h1 { font-size: 1.9rem; }
+    thead { display: none; }
+    tr { display: block; padding: 10px 0; border-bottom: 1px solid var(--line); }
+    td { display: block; border: 0; padding: 2px 0; }
+    td:first-child { font-weight: 600; }
+    td:nth-child(2)::before { content: "Why: "; color: var(--muted); }
+    td:nth-child(3)::before { content: "Kept: "; color: var(--muted); }
+  }
+  footer { margin-top: 48px; color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy</h1>
+<p class="meta">Bible Hero for iPhone · Effective December 11, 2026</p>
+
+<section class="summary" aria-labelledby="short">
+  <h2 id="short">The short version</h2>
+  <ul>
+    <li><strong>We don't collect your personal data.</strong> Bible Hero has no accounts and no servers of its own, and it contains no advertising or analytics tools.</li>
+    <li><strong>Your reading stays on your iPhone.</strong> Your translation, streak, reading plans, reminder time and onboarding answers are stored only on your device.</li>
+    <li><strong>Verse explanations are private.</strong> They are generated on your iPhone by Apple's built-in model, or come from study notes included in the app. Nothing you read is sent to us or to an AI service.</li>
+    <li><strong>Apple handles payments.</strong> We never see your name, Apple Account or payment details.</li>
+    <li><strong>We don't sell or share your data</strong>, and we don't track you across other apps or websites.</li>
+  </ul>
+</section>
+
+<h2 id="who">1. Who we are</h2>
+<p>Bible Hero (“the app”) is published by [DEVELOPER OR COMPANY LEGAL NAME], [POSTAL ADDRESS] (“we”, “us”). For any privacy question or request, email <a href="mailto:[CONTACT EMAIL]">[CONTACT EMAIL]</a>.</p>
+<p>This policy covers the Bible Hero iPhone app, its widgets and its notifications. It does not cover Apple's services (the App Store, iCloud, Apple Intelligence), which Apple's own privacy policy governs.</p>
+
+<h2 id="data">2. Information the app uses, and where it stays</h2>
+<p>The app needs a little information to work. All of it is stored in the app's private storage on your device, which your widgets can also read. None of it is sent to us.</p>
+<table>
+  <thead><tr><th>Information</th><th>Why the app uses it</th><th>Where it is kept</th></tr></thead>
+  <tbody>
+    <tr><td>Your chosen translation, verse collection and widget theme</td><td>To show the Bible text and widget the way you chose</td><td>On your device only</td></tr>
+    <tr><td>Reading activity: last chapter read, streak, reading plan progress</td><td>To continue where you left off, count your streak and track plans</td><td>On your device only</td></tr>
+    <tr><td>Onboarding answers (your goal and reading habit)</td><td>Kept so the app can personalise suggestions for you</td><td>On your device only</td></tr>
+    <tr><td>Daily reminder time</td><td>To schedule your verse notification</td><td>On your device only (notifications are scheduled locally, not sent from a server)</td></tr>
+    <tr><td>Subscription status</td><td>To unlock Premium features</td><td>Checked on your device with Apple's StoreKit; a copy of “Premium is active” is kept on your device</td></tr>
+  </tbody>
+</table>
+<p>Information about your Bible reading can reveal religious beliefs, which some laws (such as the EU General Data Protection Regulation) treat as especially sensitive. This is one reason the app keeps all of it on your device: we never receive, store or analyse it.</p>
+<p>The app writes some technical diagnostic messages, for example when an explanation fails, to your device's system log. They contain no personal information and stay on your device unless you choose to share diagnostics with Apple (see section 4).</p>
+
+<h2 id="ai">3. Verse explanations and AI</h2>
+<p>When you tap <em>Explain</em>, the app uses one of two sources:</p>
+<ul>
+  <li><strong>Apple's on-device model.</strong> On iPhones that support Apple Intelligence, the explanation is generated on your iPhone with Apple's Foundation Models framework. The verse and the explanation do not leave your device and are not sent to us.</li>
+  <li><strong>Built-in study notes.</strong> Otherwise the app shows a study note that ships inside the app. These notes were written ahead of time with AI assistance and spot-checked by people. Nothing about you was used to create them, and showing them sends no data anywhere.</li>
+</ul>
+<p>Explanations may contain mistakes. They are not professional, pastoral, medical or legal advice.</p>
+
+<h2 id="apple">4. Services provided by Apple</h2>
+<ul>
+  <li><strong>Purchases and subscriptions</strong> are processed by Apple through the App Store. Apple handles your payment details. The app receives only what StoreKit provides: which subscription is active, its dates and status. To manage or cancel, go to iPhone Settings › your name › Subscriptions.</li>
+  <li><strong>Notifications.</strong> If you allow them, daily verse reminders are created on your device. You can turn them off anytime in iPhone Settings › Notifications › Bible Hero.</li>
+  <li><strong>Crash reports and diagnostics.</strong> If you have chosen to share analytics with app developers in iPhone Settings › Privacy &amp; Security › Analytics &amp; Improvements, Apple may send us anonymous crash reports and usage statistics. Apple collects these, and they do not identify you to us. You can switch this off in the same setting.</li>
+  <li><strong>App Store downloads and ratings</strong> are handled by Apple. We see only the aggregated statistics Apple provides to developers.</li>
+</ul>
+
+<h2 id="sharing">5. Sharing, selling and tracking</h2>
+<p>We do not sell, rent or share personal information, and we do not use it for targeted advertising. The app does not track you across apps or websites owned by other companies, so it does not ask for tracking permission (App Tracking Transparency). The app contains no third-party analytics, advertising or attribution software.</p>
+<p>When you use <em>Share</em> or <em>Copy</em> on a verse, the text goes wherever you send it, under that app's own privacy policy.</p>
+
+<h2 id="retention">6. Keeping and deleting your information</h2>
+<p>Because your information exists only on your device, you control it completely:</p>
+<ul>
+  <li>Deleting Bible Hero (and its widgets) removes everything the app stored.</li>
+  <li>Your device backups (iCloud or computer) may include the app's data, under Apple's terms and your backup settings.</li>
+  <li>We hold no copy, so there is nothing for us to delete, export or correct. You can still contact us with any question.</li>
+</ul>
+<p>Your subscription is tied to your Apple Account, not to the app's data. Deleting the app does not cancel a subscription; cancel it in iPhone Settings.</p>
+
+<h2 id="rights">7. Your privacy rights</h2>
+<p>Depending on where you live, laws such as the GDPR and UK GDPR (Europe and the UK), the California Consumer Privacy Act as amended by the CPRA, and similar laws give you rights to access, correct, delete or move your personal information, and to object to or restrict its use. Because we don't collect personal information, these requests usually concern data we don't have. We will still answer every request within the time the law requires, normally within 30 days. To make a request, email <a href="mailto:[CONTACT EMAIL]">[CONTACT EMAIL]</a>.</p>
+<ul>
+  <li><strong>California residents:</strong> in the past 12 months we have not collected, sold or shared personal information as those terms are defined in the CCPA/CPRA, and we do not use or disclose sensitive personal information.</li>
+  <li><strong>EU/EEA and UK residents:</strong> the information described in section 2 is processed only on your device, under your control, to provide the features you use. We do not process it ourselves. You may complain to your local data protection authority.</li>
+</ul>
+
+<h2 id="children">8. Children</h2>
+<p>Bible Hero is intended for a general audience and is not directed at children under 13 (or the equivalent minimum age where you live). We do not knowingly collect personal information from children. The app collects none from anyone. If you believe a child has sent us personal information, for example by email, contact us and we will delete it.</p>
+
+<h2 id="security">9. Security</h2>
+<p>Your information stays in the app's sandboxed storage, protected by iOS security and, when your iPhone is locked, by its data protection. Because nothing is sent to our servers, there is no account or database of ours to breach.</p>
+
+<h2 id="contact-us">10. If you contact us</h2>
+<p>If you email us, we receive your email address and whatever you write. We use it only to reply, keep it no longer than needed to resolve your message (at most 24 months), and never add you to a mailing list without your permission.</p>
+
+<h2 id="changes">11. Changes to this policy</h2>
+<p>If a future version of the app works differently, for example by adding optional analytics, we will update this policy and the App Store privacy details <em>before</em> releasing that version, and change the date at the top. If a change materially affects how your information is handled, we will also tell you in the app.</p>
+
+<footer>
+  <p>Bible texts: Berean Standard Bible, King James Version and World English Bible, all in the public domain, from eBible.org.</p>
+  <p>Questions? <a href="mailto:[CONTACT EMAIL]">[CONTACT EMAIL]</a> · <a href="support.html">Support</a></p>
+</footer>
+</main>
+</body>
+</html>
